@@ -1,0 +1,1 @@
+A testabilidade de um software é simplesmente quão fácil [um programa de computador] pode ser testado
